@@ -1,6 +1,6 @@
 cask "jobwatch" do
-  version "0.1.1"
-  sha256 "dc1326c2e7276266739e4956951ada6b8303574e8c7a8ea3efb0a3e5aad25447"
+  version "0.1.2"
+  sha256 "01419f39b79175c5cf95105dc824175abb877806737faa61cef317469424a117"
 
   url "https://github.com/kzhxxn/JobWatch/releases/download/v#{version}/JobWatch-v#{version}.dmg"
   name "JobWatch"
