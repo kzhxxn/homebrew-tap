@@ -9,7 +9,7 @@ cask "jobwatch" do
 
   # ad-hoc 서명(미공증) — brew가 다운로드 시 격리 속성 자동 제거
   auto_updates false
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma   # sonoma(14) 이상
 
   app "JobWatch.app"
 
