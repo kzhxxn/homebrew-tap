@@ -7,8 +7,8 @@ cask "jobwatch" do
   desc "Local-first launchd job observability menu bar app"
   homepage "https://github.com/kzhxxn/JobWatch"
 
-  # ad-hoc 서명(미공증): 기본 설치는 격리 유지(Gatekeeper 적용) → 첫 실행 우클릭→열기,
-  # 또는 `--no-quarantine` 옵션. 공증하면 이 단계 불필요.
+  # ad-hoc 서명(미공증): 설치 후 격리 유지(Gatekeeper 적용) → 첫 실행은 /Applications에서
+  # 우클릭 → 열기(한 번). 공증하면 이 단계 불필요.
   auto_updates false
   depends_on macos: :sonoma   # sonoma(14) 이상
 
