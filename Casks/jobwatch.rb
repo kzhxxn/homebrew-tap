@@ -1,0 +1,20 @@
+cask "jobwatch" do
+  version "0.1.1"
+  sha256 "dc1326c2e7276266739e4956951ada6b8303574e8c7a8ea3efb0a3e5aad25447"
+
+  url "https://github.com/kzhxxn/JobWatch/releases/download/v#{version}/JobWatch-v#{version}.dmg"
+  name "JobWatch"
+  desc "Local-first launchd job observability menu bar app"
+  homepage "https://github.com/kzhxxn/JobWatch"
+
+  # ad-hoc 서명(미공증) — brew가 다운로드 시 격리 속성 자동 제거
+  auto_updates false
+  depends_on macos: ">= :sonoma"
+
+  app "JobWatch.app"
+
+  zap trash: [
+    "~/Library/Application Support/JobWatch",
+    "~/Library/LaunchAgents/com.jobwatch.user.*.plist",
+  ]
+end
